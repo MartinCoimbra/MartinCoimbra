@@ -1,19 +1,29 @@
-<h3 align="center">Hey 👋! I'm Martin 😊💻</h3>
-<p align="center" width="100%">
-   <p align="center">✨¡Welcome to my profile!✨</p>
-   <p align="center">I have a great interest in the world of software. With the ability to learn and apply my knowledge to the professional field.</p>
-   <p align="center">🚀 I like to face new challenges 🚀</p>
-   
-</p>
+# Martin Coimbra
 
-🛠️ Skills:
+<div align="center">
 
-||||||||||
-|-|-|-|-|-|-|-|-|-|
-| Front-end: | Next.js | React.js | Angular | React Native | Redux | Bootstrap | Tailwind | API REST |
-| Back-end: | Flask | Nest.js | Express.js | Node.js | TypeORM | PostgreSQL | MongoDB | MySQL |
-| Others: | GNU/Linux | Git | JavaScript | TypeScript | Python | | | |
-||||||||||
-- 📫 Contact: [Linkedin](https://www.linkedin.com/in/martincoimbra/) [![LinkedIn](https://avatars.githubusercontent.com/u/357098?s=26&v=4)](https://www.linkedin.com/in/MartinCoimbra/)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00F7A5&center=true&vCenter=true&width=550&lines=Full+Stack+Developer;AI+%26+GenAI+Enthusiast;Always+learning%2C+always+building." />
 
- 
+</div>
+
+---
+
+### About me
+
+I'm a Full Stack Developer passionate about technology, software development and Artificial Intelligence. I enjoy building applications, exploring new tools and finding better ways to solve problems.
+
+### Tech & Tools
+
+**Development:** JavaScript · React · Next.js · Node.js · Python · Django · PostgreSQL
+
+**AI:** Cursor · Claude · GitHub Copilot 
+
+**Interests:** Software Engineering · GenAI · Web Applications
+
+---
+
+<div align="center">
+
+*Always curious. Always building.* 🚀
+
+</div>
